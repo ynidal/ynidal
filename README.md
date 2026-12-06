@@ -1,8 +1,6 @@
 <div align="center">
-  <img src="assets/header.svg" alt="Yosef Nidal" width="100%"/>
-
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=600&lines=Machine+Learning+%26+MLOps;Building+systems+from+scratch;Rust+%7C+C%2B%2B+%7C+Python;RAG+%26+LLM+applications" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=600&lines=AI+Engineer;Mechanical+Engineer;Machine+Learning+%26+MLOps;Rust+%7C+C%2B%2B+%7C+Python;RAG+%26+AI+Agents" alt="Typing SVG"/>
   </a>
 </div>
 
