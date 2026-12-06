@@ -32,7 +32,18 @@
 ## 📊 GitHub stats
 
 <div align="center">
-  <img src="assets/metrics.svg" alt="GitHub metrics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ynidal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ynidal&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=ynidal&theme=tokyonight&hide_border=true" alt="Streak"/>
+</div>
+
+## 📈 Contribution graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ynidal&theme=tokyo-night&hide_border=true" alt="Activity graph"/>
 </div>
 
 ## 📫 Contact
